@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center sun circle -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,40 A14,14 0 1,0 54,68 A14,14 0 1,0 54,40 Z" />
+    <!-- Top ray -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M52,24 h4 v9 h-4 z" />
+    <!-- Bottom ray -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M52,75 h4 v9 h-4 z" />
+    <!-- Left ray -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M24,52 h9 v4 h-9 z" />
+    <!-- Right ray -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M75,52 h9 v4 h-9 z" />
+    <!-- Diagonal rays -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M33.5,36.3 L36.3,33.5 L42.7,39.9 L39.9,42.7 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M65.3,68.1 L68.1,65.3 L74.5,71.7 L71.7,74.5 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M71.7,33.5 L74.5,36.3 L68.1,42.7 L65.3,39.9 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M39.9,65.3 L42.7,68.1 L36.3,74.5 L33.5,71.7 Z" />
+</vector>
